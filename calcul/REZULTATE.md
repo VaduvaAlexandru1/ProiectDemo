@@ -1,6 +1,6 @@
 # Rezultate calculate – Vâlcea 2014 vs 2024
 
-Generate automat de `calcul/calculeaza_indicatorii.py` din fișierele din `data/`.
+Valorile sunt calculate în Excel (`calcul/ProiectDemografie_Valcea_2014_2024.xlsx`, foaia `Rezultate`; formule în foile `Natalitate`, `Mortalitate`, `Structura`, `Varsta`). Acest fișier este doar o sinteză pentru raport, extrasă din workbook.
 
 **Surse:** INS – TEMPO-online, tabelele POP106A, POP201I, POP201H, POP206K (verificări: POP109A, POP113A, POP203B). **Populație de referință:** rezidentă, 1 iulie.
 
@@ -64,7 +64,7 @@ Formula: `N_g / F_g × 1000`, unde `F_g` este populația feminină rezidentă di
 
 ## f) Rate specifice de mortalitate pe grupe de vârste (total ambele sexe)
 
-Formula: `D_g / P_g × 1000`. Ratele pe sexe sunt în `calcul/indicatori.csv`.
+Formula: `D_g / P_g × 1000`. Ratele pe sexe sunt în foaia `Mortalitate` din `calcul/ProiectDemografie_Valcea_2014_2024.xlsx`.
 
 | Grupa de vârstă | Decese 2014 | Populație 2014 | Rată 2014 (‰) | Decese 2024 | Populație 2024 | Rată 2024 (‰) |
 |---|---:|---:|---:|---:|---:|---:|

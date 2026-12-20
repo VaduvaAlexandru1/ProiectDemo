@@ -10,7 +10,7 @@
 ## Structura proiectului
 ```
 /data        – surse brute + link-uri/capturi
-/calcul      – fișier indicatori (Excel/Python)
+/calcul      – workbook Excel cu indicatori (formule)
 /grafice     – export PNG/SVG
 /raport      – document final (Word/PDF)
 /prezentare  – slide-uri + script 3 min

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vâlcea 65+ · Mock-up medical UI</title>
+<link rel="stylesheet" href="valcea65_mockup.css" />
+</head>
+<body>
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </div>
+      <div>
+        <strong>Vâlcea 65+</strong>
+        <span>panou de proximitate</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="nav-label">PRINCIPAL</div>
+      <nav class="nav">
+        <button class="nav-item active" type="button" onclick="activateNav(this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Panou general
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Z"/><path d="M9 4v13M15 6.5v13"/></svg>
+          Hartă de risc
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3.5-4 3 2.5L19 8"/></svg>
+          Comune &amp; indicatori
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3-7 5-10 8-10s5 3 8 10"/><path d="M12 7v10M8.5 17h7"/></svg>
+          Simulare 2030
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7V3Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          Rapoarte
+        </button>
+      </nav>
+    </div>
+
+    <div class="side-note">
+      <strong><span class="dot"></span>Date reale INS / TEMPO</strong>
+      <p>POP106A, POP108D · Vâlcea 2014 vs. 2024. Scorul de acces la servicii este ilustrativ în acest mock-up.</p>
+    </div>
+
+    <div class="profile">
+      <div class="avatar">DSP</div>
+      <div>
+        <b>Echipa DSP Vâlcea</b>
+        <span>Coordonator program</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">SĂNĂTATE PUBLICĂ · JUDEȚUL VÂLCEA</div>
+        <h1>Unde intervenim mai întâi?</h1>
+        <p class="subtitle">Îmbătrânirea populației și prioritatea serviciilor de proximitate pentru vârstnici</p>
+      </div>
+      <div class="top-actions">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          Caută o comună…
+        </div>
+        <div class="chip"><span class="pulse"></span>Date INS · 2014 vs. 2024</div>
+        <button class="btn btn-primary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7V3Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          Generează raport
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI -->
+    <section class="kpi-row">
+      <div class="kpi teal">
+        <div class="kpi-top">
+          <span class="kpi-label">Populația de 65+ ani</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/></svg></div>
+        </div>
+        <div class="kpi-value">23,97<small>%</small></div>
+        <div class="kpi-delta up">▲ +3,70 pp față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none"><path d="M2 22 C35 20, 50 19, 78 16 S130 13, 158 9 S196 6, 218 4" fill="none" stroke="#159A94" stroke-width="2.4" stroke-linecap="round"/><path d="M2 22 C35 20, 50 19, 78 16 S130 13, 158 9 S196 6, 218 4 L218 28 L2 28Z" fill="rgba(21,154,148,.09)"/></svg>
+      </div>
+      <div class="kpi blue">
+        <div class="kpi-top">
+          <span class="kpi-label">Vârsta mediană</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+        </div>
+        <div class="kpi-value">48,11<small>ani</small></div>
+        <div class="kpi-delta up">▲ +4,08 ani față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none"><path d="M2 23 C38 21, 58 20, 88 16 S140 12, 168 8 S198 6, 218 5" fill="none" stroke="#4D8EE8" stroke-width="2.4" stroke-linecap="round"/><path d="M2 23 C38 21, 58 20, 88 16 S140 12, 168 8 S198 6, 218 5 L218 28 L2 28Z" fill="rgba(77,142,232,.09)"/></svg>
+      </div>
+      <div class="kpi violet">
+        <div class="kpi-top">
+          <span class="kpi-label">Indice de îmbătrânire</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V9M12 19V5M19 19v-7"/><path d="M3 19h18"/></svg></div>
+        </div>
+        <div class="kpi-value">183,83<small>la 100 tineri</small></div>
+        <div class="kpi-delta up">▲ +41,89 față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none"><path d="M2 24 C40 22, 64 20, 95 17 S145 12, 172 9 S200 6, 218 4" fill="none" stroke="#786CE8" stroke-width="2.4" stroke-linecap="round"/><path d="M2 24 C40 22, 64 20, 95 17 S145 12, 172 9 S200 6, 218 4 L218 28 L2 28Z" fill="rgba(120,108,232,.09)"/></svg>
+      </div>
+      <div class="kpi coral">
+        <div class="kpi-top">
+          <span class="kpi-label">Comune prioritare</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.2"/></svg></div>
+        </div>
+        <div class="kpi-value">6<small>din 89 localități</small></div>
+        <div class="kpi-delta muted-delta">Top după ponderea 65+ în 2024</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none"><rect x="8" y="12" width="22" height="12" rx="5" fill="#F9C5BF"/><rect x="42" y="9" width="22" height="15" rx="5" fill="#F6AFA8"/><rect x="76" y="6" width="22" height="18" rx="5" fill="#F0766B"/><rect x="110" y="10" width="22" height="14" rx="5" fill="#F6AFA8"/><rect x="144" y="13" width="22" height="11" rx="5" fill="#F9C5BF"/><rect x="178" y="15" width="22" height="9" rx="5" fill="#FBD8D3"/></svg>
+      </div>
+    </section>
+
+    <!-- MAP + LIST -->
+    <section class="content-grid">
+      <article class="card map-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Hartă de prioritate</h2>
+            <p class="card-sub">Ponderea populației de 65+ ani pe localități · apasă un pin pentru detalii</p>
+          </div>
+          <div class="pills" id="filterPills">
+            <button class="pill active" type="button" data-filter="all">Toate</button>
+            <button class="pill" type="button" data-filter="high">65+ ≥ 39%</button>
+            <button class="pill" type="button" data-filter="fast">Creștere ≥ 10 pp</button>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <svg class="map-svg" viewBox="0 0 620 410" role="img" aria-label="Hartă stilizată a județului Vâlcea cu localitățile prioritare">
+            <defs>
+              <linearGradient id="countyFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F4FCFB"/><stop offset=".55" stop-color="#E4F3FB"/><stop offset="1" stop-color="#E9F0FF"/>
+              </linearGradient>
+              <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2A7087" flood-opacity=".13"/>
+              </filter>
+              <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1" fill="#B9DCE5" opacity=".5"/>
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="620" height="410" fill="url(#dots)" opacity=".55"/>
+            <path d="M292 34 C360 26, 445 62, 478 122 C510 180, 495 238, 464 286 C430 338, 366 371, 294 367 C220 363, 150 334, 118 274 C88 218, 94 146, 138 96 C174 55, 236 39, 292 34 Z"
+                  fill="url(#countyFill)" stroke="#BFDDE6" stroke-width="2" filter="url(#softShadow)"/>
+            <path d="M292 34 C360 26, 445 62, 478 122 C510 180, 495 238, 464 286 C430 338, 366 371, 294 367 C220 363, 150 334, 118 274 C88 218, 94 146, 138 96 C174 55, 236 39, 292 34 Z"
+                  fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="4 6" opacity=".8"/>
+            <!-- râuri / rețea stilizată -->
+            <path d="M235 64 C245 130, 282 175, 300 225 C320 280, 305 320, 286 350" fill="none" stroke="#BFDDE8" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+            <path d="M402 100 C375 160, 345 190, 300 225 C250 265, 215 292, 165 300" fill="none" stroke="#C7E4EE" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+            <!-- contururi decorative -->
+            <path d="M170 120 C205 108, 238 115, 260 132 M350 250 C386 240, 418 208, 432 170 M195 268 C220 280, 250 286, 275 284" fill="none" stroke="#CBE6EC" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 8" opacity=".9"/>
+            <text x="42" y="54" font-size="11" font-weight="700" fill="#86A9B7" letter-spacing="1.4">JUDETUL VÂLCEA</text>
+            <text x="42" y="70" font-size="10" fill="#9DB9C5">89 de localități · 2014 → 2024</text>
+            <!-- pinii se generează din JS -->
+            <g id="mapPins"></g>
+          </svg>
+        </div>
+        <div class="legend">
+          <div class="legend-items">
+            <span><i style="background:#F0766B"></i>risc ridicat (65+ ≥ 39%)</span>
+            <span><i style="background:#EBA83A"></i>creștere accelerată (≥ 10 pp)</span>
+            <span><i style="background:#2BA9A2"></i>celelalte comune din top</span>
+          </div>
+          <span class="map-note">Sursă: POP108D (populație după domiciliu) · mock-up</span>
+        </div>
+      </article>
+
+      <article class="card list-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Comune prioritare</h2>
+            <p class="card-sub">Top 6 după ponderea populației de 65+ ani în 2024</p>
+          </div>
+          <span class="tag teal">89 localități</span>
+        </div>
+        <div class="commune-list" id="communeList"></div>
+        <div class="list-foot">Selecția este orientativă. Pentru prioritizare finală se adaugă accesul la servicii (medic de familie, farmacie, spital, transport sanitar).</div>
+      </article>
+    </section>
+
+    <!-- DETAIL + CHART -->
+    <section class="detail-grid">
+      <article class="card detail-card" id="detailCard"></article>
+      <article class="card compare-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Evoluție 2014 → 2024</h2>
+            <p class="card-sub">Ponderea populației de 65+ ani în comunele din top</p>
+          </div>
+          <span class="tag blue">+ pp</span>
+        </div>
+        <div class="chart-legend">
+          <span><i style="background:#BFD9E7"></i>2014</span>
+          <span><i style="background:linear-gradient(90deg,#2BB7AD,#4D8EE8)"></i>2024</span>
+        </div>
+        <div class="compare-list" id="compareList"></div>
+        <div class="chart-foot">Creșterea cea mai accentuată: <b>Boișoara (+12,4 pp)</b>, urmată de Orlești (+9,9 pp) și Scundu (+9,5 pp).</div>
+      </article>
+    </section>
+
+    <!-- MOBILE -->
+    <section class="card mobile-section">
+      <div class="card-head" style="margin-bottom:12px">
+        <div>
+          <h2 class="card-title">Aplicația de teren</h2>
+          <p class="card-sub">Companion mobil pentru echipa de îngrijire la domiciliu și pentru vârstnicul singur</p>
+        </div>
+        <span class="tag teal">mobile preview</span>
+      </div>
+      <div class="phones-wrap">
+        <!-- Phone 1 -->
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-status"><span>09:41</span><span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:10px"></i></span></div>
+            <div class="phone-head">
+              <div class="phone-kicker">ECHIPA MOBILĂ · VÂLCEA</div>
+              <h3>Vizitele de azi</h3>
+              <p>Marți, 22 decembrie · 3 opriri pe traseu</p>
+            </div>
+            <div class="phone-body">
+              <div class="mini-card">
+                <div class="route-stop">
+                  <div class="stop-dot a">1</div>
+                  <div><strong>Stănești</strong><span>40,5% din populație are 65+ ani</span></div>
+                  <span class="route-time">09:30</span>
+                </div>
+                <div class="route-stop">
+                  <div class="stop-dot b">2</div>
+                  <div><strong>Boișoara</strong><span>creștere +12,4 pp · prioritate mobilă</span></div>
+                  <span class="route-time">11:15</span>
+                </div>
+                <div class="route-stop">
+                  <div class="stop-dot c">3</div>
+                  <div><strong>Glăvile</strong><span>40,0% din populație are 65+ ani</span></div>
+                  <span class="route-time">13:00</span>
+                </div>
+              </div>
+              <div class="mini-card" style="padding:10px 12px">
+                <div class="care-row">
+                  <div class="care-avatar">AM</div>
+                  <div><strong>Ana M., asistentă comunitară</strong><span>4 vizite programate · 2 check-in-uri</span></div>
+                  <span class="care-pill">azi</span>
+                </div>
+              </div>
+              <button class="phone-btn" type="button">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                Începe traseul
+              </button>
+            </div>
+            <div class="phone-nav">
+              <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9H3v-9Z"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.2"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.5-4 12.5-4 14 0"/></svg></span>
+            </div>
+          </div>
+        </div>
+        <!-- Phone 2 -->
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-status"><span>08:42</span><span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:10px"></i></span></div>
+            <div class="phone-head">
+              <div class="phone-kicker">VÂRSTNICUL SINGUR</div>
+              <h3>Bună, doamnă Maria</h3>
+              <p>Totul este în regulă astăzi?</p>
+            </div>
+            <div class="phone-body">
+              <div class="checkin-card">
+                <div class="checkin-ring">
+                  <div class="checkin-inner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/><path d="m9 11 2 2 4-4"/></svg>
+                    <strong>Sunt bine</strong>
+                    <span>apasă o dată pe zi</span>
+                  </div>
+                </div>
+                <h4>Check-in trimis la 08:42</h4>
+                <p>Fiica dumneavoastră și asistenta comunitară au fost anunțate.</p>
+              </div>
+              <div class="mini-card" style="padding:10px 12px">
+                <div class="care-row">
+                  <div class="care-avatar" style="background:var(--teal-soft);color:var(--teal-dark)">MC</div>
+                  <div><strong>Maria C., asistentă</strong><span>Următoarea vizită: joi, 10:00</span></div>
+                  <span class="care-pill">programată</span>
+                </div>
+              </div>
+              <div class="alert-soft">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>
+                Dacă nu se înregistrează check-in-ul până la ora 12:00, aparținătorul primește o alertă (simulat în demo).
+              </div>
+            </div>
+            <div class="phone-nav">
+              <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4l2.5 1.5"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.5-4 12.5-4 14 0"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="disclaimer">
+      <b>Mock-up demonstrativ.</b> Valorile demografice pentru comune (ponderea populației de 65+ ani în 2014 și 2024) provin din date INS/TEMPO – POP108D (populație după domiciliu) și sunt preluate din analiza proiectului. Scorul de prioritate, recomandările de servicii și funcționalitățile de alocare sunt ilustrative, pentru a arăta fluxul propus; ele urmează a fi validate cu date DSP/CAS Vâlcea și OpenStreetMap. Interfața este inspirată de principii de medical UI design: paletă calmă, carduri rotunjite, ierarhie clară și accesibilitate.
+    </footer>
+  </main>
+</div>
+
+<script>
+  const communes = [
+    {id:'stanesti', name:'Stănești', y2014:34.0, y2024:40.5, delta:6.5, x:335, y:92, risk:'ridicat', label:'Vârf județean', note:'Cea mai mare pondere a populației de 65+ ani din județ: 4 din 10 locuitori au peste 65 de ani.'},
+    {id:'glavile', name:'Glăvile', y2014:33.7, y2024:40.0, delta:6.3, x:245, y:104, risk:'ridicat', label:'65+ la 40%', note:'Pondere foarte ridicată a vârstnicilor, într-o comună rurală cu populație în scădere.'},
+    {id:'boisoara', name:'Boișoara', y2014:26.8, y2024:39.2, delta:12.4, x:332, y:176, risk:'accelerat', label:'Creștere accelerată', note:'Cea mai rapidă îmbătrânire din top: ponderea 65+ a crescut cu 12,4 puncte procentuale în 10 ani.'},
+    {id:'runcu', name:'Runcu', y2014:31.9, y2024:37.4, delta:5.5, x:230, y:238, risk:'ridicat', label:'Rural subcarpatic', note:'Pondere ridicată a vârstnicilor și tendință de creștere susținută a îmbătrânirii.'},
+    {id:'orlesti', name:'Orlești', y2014:26.5, y2024:36.5, delta:9.9, x:172, y:178, risk:'accelerat', label:'Creștere rapidă', note:'Aproape 10 puncte procentuale în plus în 10 ani: comuna intră puternic în zona de risc.'},
+    {id:'scundu', name:'Scundu', y2014:26.7, y2024:36.2, delta:9.5, x:178, y:272, risk:'accelerat', label:'Îmbătrânire accentuată', note:'Creștere accelerată a ponderii vârstnicilor, tipică pentru mediul rural din Oltenia.'}
+  ];
+
+  let selectedId = 'stanesti';
+  let activeFilter = 'all';
+
+  const colorFor = c => c.risk === 'accelerat' ? '#EBA83A' : (c.y2024 >= 39 ? '#F0766B' : '#2BA9A2');
+  const sorted = [...communes].sort((a,b)=> b.y2024 - a.y2024);
+  sorted.forEach((c,i)=> c.rank = i+1);
+
+  function renderPins(){
+    const g = document.getElementById('mapPins');
+    g.innerHTML = communes.map(c => {
+      const dx = c.x > 400 ? -12 : 20;
+      const dy = c.y < 130 ? -12 : 4;
+      const anchor = c.x > 400 ? 'end' : 'start';
+      return `
+        <g class="map-pin ${c.id===selectedId?'active':''}" data-id="${c.id}" transform="translate(${c.x} ${c.y})" onclick="selectCommune('${c.id}')">
+          <circle class="pin-halo" r="25" fill="${colorFor(c)}" opacity=".22"></circle>
+          <circle class="pin-core" r="16" fill="${colorFor(c)}" stroke="white" stroke-width="3"></circle>
+          <text class="pin-rank" text-anchor="middle" y="3.6">${c.rank}</text>
+          <text class="pin-label" x="${dx}" y="${dy}" text-anchor="${anchor}">${c.name}</text>
+        </g>`;
+    }).join('');
+  }
+
+  function visibleCommunes(){
+    if(activeFilter==='high') return sorted.filter(c=>c.y2024>=39);
+    if(activeFilter==='fast') return sorted.filter(c=>c.delta>=10);
+    return sorted;
+  }
+
+  function renderList(){
+    const list = document.getElementById('communeList');
+    const items = visibleCommunes();
+    list.innerHTML = items.map(c => `
+      <button class="commune-row ${c.id===selectedId?'active':''} ${c.risk!=='accelerat' && c.y2024>=39 ? 'high':''}" type="button" onclick="selectCommune('${c.id}')">
+        <span class="rank">${c.rank}</span>
+        <span>
+          <span class="commune-name">${c.name}</span>
+          <span class="commune-meta">${c.rank===1?'vârf județean':(c.delta>=10?'creștere rapidă':'rural')} <span class="trend-up">+${String(c.delta).replace('.',',')} pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:${Math.max(8,(c.y2024/42)*100)}%"></span></span>
+        </span>
+        <span class="commune-val"><strong>${String(c.y2024).replace('.',',')}%</strong><span>65+ în 2024</span></span>
+      </button>`).join('');
+    document.querySelectorAll('#mapPins .map-pin').forEach(el=>{
+      const c = communes.find(x=>x.id===el.dataset.id);
+      el.style.opacity = items.some(x=>x.id===c.id) ? 1 : .18;
+      el.style.pointerEvents = items.some(x=>x.id===c.id) ? 'auto' : 'none';
+    });
+    document.querySelectorAll('#filterPills .pill').forEach(p=>p.classList.toggle('active', p.dataset.filter===activeFilter));
+  }
+
+  function renderDetail(){
+    const c = communes.find(x=>x.id===selectedId);
+    const deltaSign = '+';
+    const priority = c.rank === 1 ? 'Prioritate 1' : (c.delta >= 10 ? 'Prioritate mobilă' : 'În top 6');
+    const recNote = c.delta >= 10
+      ? 'Creșterea accelerată a ponderii 65+ o face candidată pentru o echipă mobilă care să preia și vizitele la domiciliu.'
+      : 'Ponderea ridicată a vârstnicilor susține intervenții de proximitate pentru monitorizare și sprijin la domiciliu.';
+    document.getElementById('detailCard').innerHTML = `
+      <div class="detail-top">
+        <div class="detail-name">
+          <div class="detail-avatar">${c.rank}</div>
+          <div>
+            <h2>${c.name}</h2>
+            <p>Comună rurală · județul Vâlcea · ${c.label}</p>
+          </div>
+        </div>
+        <span class="tag ${c.delta>=10?'coral':'teal'}">${priority}</span>
+      </div>
+      <div class="detail-stats">
+        <div class="stat"><span>Populație 65+ · 2024</span><strong>${String(c.y2024).replace('.',',')}<small>%</small></strong></div>
+        <div class="stat"><span>Populație 65+ · 2014</span><strong>${String(c.y2014).replace('.',',')}<small>%</small></strong></div>
+        <div class="stat"><span>Creștere 2014 → 2024</span><strong style="color:var(--coral)">${deltaSign}${String(c.delta).replace('.',',')}<small> pp</small></strong></div>
+        <div class="stat"><span>Loc în top județean</span><strong>#${c.rank}<small> din 89</small></strong></div>
+      </div>
+      <div class="insight">
+        <div class="insight-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-4 10.5V17h8v-3.5A6 6 0 0 0 12 3Z"/><path d="M9.5 20h5"/></svg></div>
+        <p><b>${c.note}</b> ${recNote}</p>
+      </div>
+      <p class="rec-title">Direcții de intervenție · ipoteze de lucru</p>
+      <div class="rec-grid">
+        <div class="rec-card">
+          <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/><path d="M12 9v4M10 11h4"/></svg></div>
+          <strong>Echipă mobilă la domiciliu</strong>
+          <span>Vizite periodice pentru vârstnicii singuri sau cu mobilitate redusă.</span>
+        </div>
+        <div class="rec-card">
+          <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M7 17v2M17 17v2M7 9h10M7 13h4"/></svg></div>
+          <strong>Transport sanitar programat</strong>
+          <span>Curse planificate către medicul de familie / spitalul din Râmnicu Vâlcea.</span>
+        </div>
+        <div class="rec-card">
+          <div class="rec-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-5h6v5M12 9v3M10.5 10.5h3"/></svg></div>
+          <strong>Centru de zi &amp; telemedicină</strong>
+          <span>Punct de sprijin local și consultații la distanță cu specialiști.</span>
+        </div>
+      </div>
+      <div class="detail-actions">
+        <button class="btn btn-primary" type="button">Adaugă la planul de intervenție</button>
+        <button class="btn btn-soft" type="button">Simulează 2030</button>
+        <button class="btn btn-ghost" type="button">Export fișă comună</button>
+      </div>`;
+  }
+
+  function renderCompare(){
+    const list = document.getElementById('compareList');
+    const max = 42;
+    list.innerHTML = sorted.map(c=>`
+      <div class="cmp-row">
+        <span class="cmp-name">${c.name}</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill y14" style="width:${Math.max(6,(c.y2014/max)*100)}%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill y24" style="width:${Math.max(6,(c.y2024/max)*100)}%"></span></span>
+        </span>
+        <span class="cmp-val">${String(c.y2024).replace('.',',')}%<small>+${String(c.delta).replace('.',',')} pp</small></span>
+      </div>`).join('');
+  }
+
+  function selectCommune(id){
+    selectedId = id;
+    renderPins();
+    renderList();
+    renderDetail();
+  }
+
+  document.querySelectorAll('#filterPills .pill').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      activeFilter = btn.dataset.filter;
+      const items = visibleCommunes();
+      if(items.length && !items.some(c=>c.id===selectedId)) selectedId = items[0].id;
+      renderPins(); renderList(); renderDetail();
+    });
+  });
+
+  function activateNav(btn){
+    document.querySelectorAll('.nav-item').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  renderPins();
+  renderList();
+  renderDetail();
+  renderCompare();
+</script>
+</body>
+</html>

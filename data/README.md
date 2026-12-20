@@ -13,7 +13,7 @@ Extrase brute folosite în proiect (INS – TEMPO-online, județul Vâlcea, 2014
 | `POP203B_rata_fertilitate_valcea_2014_2024.csv` | POP203B | Rate de fertilitate oficiale pe medii (control) |
 
 Note:
-- Rândurile „Total” nu sunt incluse în extrasele API; totalurile se obțin prin însumare (vezi `calcul/calculeaza_indicatorii.py`).
+- Rândurile „Total” nu sunt incluse în extrasele API; totalurile se obțin prin formulele `SUMIFS` din workbook-ul Excel `calcul/ProiectDemografie_Valcea_2014_2024.xlsx` (foile `Populatie`, `Nasteri`, `Decese`).
 - În POP201I, categoria agregată a tatălui „50 ani și peste” coexistă cu subgrupele 50–54, 55–59, 60–64 și 65+; subgrupele se exclud la însumare pentru a evita dubla numărare.
 - **Lipsă:** nu există tabel TEMPO cu născuți-vii după starea civilă a mamei (indicatorul d).
 - Nu șterge fișierele brute după prelucrare – sunt dovada sursei.

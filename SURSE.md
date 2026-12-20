@@ -26,7 +26,9 @@
 | Vârsta medie a populației (1 iulie) | INS – TEMPO-online | **POP109A** | `data/POP109A_varsta_medie_valcea_2014_2024.csv` | Vâlcea, 2014/2024; valoare oficială pe sexe × medii pentru control; abatere max. 0,12 ani față de calculul din POP106A. |
 | Vârsta mediană a populației (1 ianuarie) | INS – TEMPO-online | **POP113A** | `data/POP113A_varsta_mediana_valcea_2014_2024.csv` | Vâlcea, 2014/2024; valoare oficială pe sexe pentru control (referință 1 ianuarie, față de 1 iulie în POP106A). |
 | Născuți-vii pe stare civilă a mamei | **NEDISPONIBIL în TEMPO / INS+** | — | — | Nu există tabel în catalogul TEMPO curent cu născuți-vii după starea civilă a mamei la nivel de județ. Indicatorul **d) rămâne de completat**: de întrebat la seminar sau de căutat în Anuarul statistic / „Mișcarea naturală a populației”. |
-| Raport îmbătrânire în județ | studiu/raport extern | — | — | pentru criteriul 7 (citare) – de găsit și citat |
+| Studiu / raport despre îmbătrânirea populației în Vâlcea (criteriul 7 – citare) | Popa-Nedelcu R., Domnariu C. D., Siserman C., Delcea C. (2024), *Population Health Review in Vâlcea County in the Last Decade*, Filodiritto Editore, ISBN 979-12-80225-64-1 | DOI: 10.26352/i914-population_health_review-2024 | [PDF](https://www.sexology.ro/wp-content/uploads/2025/01/I914-E-Book-Population-Health-Review-in-Valcea-2024-1.pdf) · [DOI](https://doi.org/10.26352/i914-population_health_review-2024) | Studiu direct despre județul Vâlcea: analiză demografică (vârsta medie 44,8 ani, îmbătrânire, declin natural, speranță de viață) și starea de sănătate a populației în ultimul deceniu; de citat la comentarii și în raport. |
+| Studiu alternativ despre îmbătrânire (criteriul 7) | Șoșea C. (2022), *Population ageing in rural Romania – regional disparities and social implications*, Annals of the University of Craiova – Series Geography, 22(1) | DOI: 10.52846/aucsg.22.1.07 | [DOI](https://doi.org/10.52846/aucsg.22.1.07) · [PDF](https://analegeo.ro/wp-content/uploads/2022/02/Sosea_2021.pdf) | Îmbătrânirea și declinul rural în România postcomunistă; context național/regional pentru Vâlcea. |
+| Studiu alternativ despre îmbătrânire (criteriul 7) | Muntele I., Horea-Șerban R.-I. (2024), *Regional patterns of the population ageing process in Romania (1992–2021)*, Revue Roumaine de Géographie / Romanian Journal of Geography, 68(2) | DOI: 10.59277/rrg.2024.2.01 | [DOI](https://doi.org/10.59277/rrg.2024.2.01) | Tipologii regionale și locale ale îmbătrânirii; context pentru disparitățile din Oltenia. |
 
 ## Linkuri de verificare online (CSV)
 
@@ -47,7 +49,7 @@ Extrasele CSV folosite pot fi verificate/descărcate direct din API-ul public IN
 
 ## Capturi / extrase
 - Fișierele CSV din `data/` sunt extrasele folosite (descărcate în 20.12.2026, UTF-8 cu BOM).
-- Rezultatele calculelor sunt în `calcul/indicatori.csv` și `calcul/REZULTATE.md` (generate de `calcul/calculeaza_indicatorii.py`).
+- Rezultatele calculelor sunt în workbook-ul Excel `calcul/ProiectDemografie_Valcea_2014_2024.xlsx` (foile `Natalitate`, `Mortalitate`, `Structura`, `Varsta`, sinteza în `Rezultate`); toate valorile derivate sunt formule Excel. Sinteza lizibilă pentru raport este în `calcul/REZULTATE.md`.
 - Nu șterge fișierele brute după prelucrare – sunt dovada sursei.
 - Opțional: adaugă o captură de ecran cu filtrele TEMPO aplicate (Vâlcea, 2014/2024).
 
