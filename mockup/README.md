@@ -11,7 +11,7 @@ Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): pal
 | `valcea65_mockup_preview.png` | captură completă a ecranului (pentru raport / slide-uri) |
 | `valcea65_mockup.pdf` | versiunea PDF a mock-up-ului (pentru anexe) |
 | `PROBLEMA_SOLUTIE.md` | formularea problemei și descrierea soluției |
-| `VARIANTE_SIMPLE.md` | variantele analizate și cifrele pe comune (POP108D) |
+| `SOLUTIE.md` | soluția unică propusă (panou de prioritate + check-in zilnic) și cifrele pe comune (POP108D) |
 
 ## Ce arată mock-up-ul
 
@@ -23,7 +23,7 @@ Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): pal
 
 ## Date și limitări
 
-- Valorile demografice pentru comune (ponderea 65+ în 2014 și 2024) provin din **INS/TEMPO – POP108D** (populație după domiciliu) și sunt preluate din analiza proiectului (`VARIANTE_SIMPLE.md`).
+- Valorile demografice pentru comune (ponderea 65+ în 2014 și 2024) provin din **INS/TEMPO – POP108D** (populație după domiciliu) și sunt preluate din analiza proiectului (`SOLUTIE.md`).
 - Indicatorii județeni afișați în KPI sunt cei calculați în `calcul/ProiectDemografie_Valcea_2014_2024.xlsx` (populație rezidentă, POP106A).
 - Scorul de prioritate, recomandările de servicii și funcționalitățile de alocare sunt **ilustrative** (mock-up), urmează a fi validate cu DSP/CAS Vâlcea și date OpenStreetMap.
 

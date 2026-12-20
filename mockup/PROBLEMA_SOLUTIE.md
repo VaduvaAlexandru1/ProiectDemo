@@ -58,6 +58,7 @@ Problemă = **lipsa unui instrument de tip „hartă a vulnerabilității vârst
 - **Hartă interactivă + clasament** al comunelor, cu filtre pe componente (ex. doar comunele cu 65+ peste X% și fără medic de familie).
 - **Modul de simulare** 2030/2040 pe baza tendințelor din datele INS.
 - **Modul de alocare/prioritizare**: propune unde ar trebui direcționate echipele de îngrijire la domiciliu / transportul sanitar / centrele de zi.
+- **Modul de semnalare zilnică**: check-in „Sunt bine” pentru vârstnicul singur sau grav bolnav, cu alertă la check-in lipsă și escaladare către echipa mobilă în 24 de ore.
 - **Export/raport** pentru primărie/DSP/Consiliul Județean.
 
 ## Date disponibile / necesare
