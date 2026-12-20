@@ -1,0 +1,33 @@
+# Calcul indicatori
+
+Pune aici fișierul de calcul (Excel, Python, R). Recomandat: un singur fișier sursă de date + o foaie/secțiune de indicatori, ca să eviți erorile de transcriere.
+
+## Formule de referință
+> Verifică metodologia exactă de la seminar înainte de a le folosi (mai ales vârsta medie/mediană).
+
+Notații: `N` = născuți-vii, `P` = populație totală, `D` = decese, `P_f(g)` = populație feminină în grupa de vârstă g, `P_x` = populație la vârsta x.
+
+| Indicator | Formulă |
+|---|---|
+| Rata generală de natalitate | `N / P × 1000` |
+| Rata specifică de natalitate pe grupa g | `N_g / P_f(g) × 1000` |
+| Rată de fertilitate feminină pe grupa cincinală | `N_g / P_f(g) × 1000` (femei 15–49) |
+| Contribuția mamelor căsătorite | `N_căsătorite / P × 1000` |
+| Contribuția mamelor necăsătorite | `N_necăsătorite / P × 1000` |
+| Rata generală de mortalitate pe sex | `D_sex / P_sex × 1000` |
+| Rata specifică de mortalitate pe grupa x | `D_x / P_x × 1000` |
+| Contribuția sexului la RGM | `D_sex / P × 1000` |
+| Ponderea populației vârstnice | `P_65+ / P × 100` |
+| Ponderea populației tinere | `P_0–14 / P × 100` |
+| Indicele de îmbătrânire demografică | `P_65+ / P_0–14 × 100` |
+| Indicele de senioritate | `P_65+ / P_15–64 × 100` |
+| Raport de dependență a tinerilor | `P_0–14 / P_15–64 × 100` |
+| Raport de dependență a vârstnicilor | `P_65+ / P_15–64 × 100` |
+| Vârsta medie | `Σ(x_mijloc × P_x) / P` |
+| Vârsta mediană | vârsta la care cumulul populației atinge 50% (cu interpolare în interval) |
+
+## Bune practici
+- Păstrează populația de referință consecventă (ex. 1 iulie) pentru ambii ani.
+- Rotunjește doar la afișare, nu în calcule.
+- Adaugă o coloană de verificare: suma grupelor = total.
+- Documentează fiecare sursă direct lângă tabel.
