@@ -26,8 +26,21 @@ Notații: `N` = născuți-vii, `P` = populație totală, `D` = decese, `P_f(g)` 
 | Vârsta medie | `Σ(x_mijloc × P_x) / P` |
 | Vârsta mediană | vârsta la care cumulul populației atinge 50% (cu interpolare în interval) |
 
+## Fișiere
+- `descarca_date.py` – descarcă din API-ul INS+ (TEMPO) extrasele CSV pentru Vâlcea 2014/2024 în `data/`.
+- `calculeaza_indicatorii.py` – citește extrasele din `data/`, validează datele și calculează indicatorii a–l, vârsta medie și vârsta mediană.
+- `REZULTATE.md` – tabelele de rezultate generate automat (pentru raport).
+- `indicatori.csv` – aceleași rezultate, în format lung (o linie per indicator/categorie).
+
+Rulare:
+```
+python calcul/descarca_date.py
+python calcul/calculeaza_indicatorii.py
+```
+
 ## Bune practici
-- Păstrează populația de referință consecventă (ex. 1 iulie) pentru ambii ani.
+- Păstrează populația de referință consecventă (aici: rezidentă, 1 iulie) pentru ambii ani.
 - Rotunjește doar la afișare, nu în calcule.
-- Adaugă o coloană de verificare: suma grupelor = total.
+- Adaugă o coloană de verificare: suma grupelor = total (scriptul verifică POP201I = POP201H și compară cu POP109A/POP203B).
 - Documentează fiecare sursă direct lângă tabel.
+- **Indicatorul d)** nu poate fi calculat din TEMPO (lipsă date pe starea civilă a mamei) – vezi `SURSE.md`.
