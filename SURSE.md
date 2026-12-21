@@ -50,6 +50,7 @@ Extrasele CSV folosite pot fi verificate/descărcate direct din API-ul public IN
 ## Capturi / extrase
 - Fișierele CSV din `data/` sunt extrasele folosite (descărcate în 20.12.2026, UTF-8 cu BOM).
 - Rezultatele calculelor sunt în workbook-ul Excel `calcul/ProiectDemografie_Valcea_2014_2024.xlsx` (foile `Natalitate`, `Mortalitate`, `Structura`, `Varsta`, sinteza în `Rezultate`); toate valorile derivate sunt formule Excel. Sinteza lizibilă pentru raport este în `calcul/REZULTATE.md`.
+- Graficele finale sunt în `grafice/` (PNG + SVG): `grafic_mortalitate_2014_2024` și `grafic_fertilitate_2014_2024`, generate de `calcul/construieste_grafice.py` din valorile workbook-ului.
 - Nu șterge fișierele brute după prelucrare – sunt dovada sursei.
 - Opțional: adaugă o captură de ecran cu filtrele TEMPO aplicate (Vâlcea, 2014/2024).
 

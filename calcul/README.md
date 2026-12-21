@@ -49,12 +49,14 @@ Notații: `N` = născuți-vii, `P` = populație totală, `D` = decese, `F(g)` = 
 - `recalculeaza_excel.ps1` – deschide workbook-ul în Excel, forțează recalcularea completă și salvează valorile cache.
 - `descarca_date.py` – descarcă extrasele CSV din API-ul public INS+ (TEMPO) în `data/`.
 - `REZULTATE.md` – sinteză lizibilă extrasă din foaia `Rezultate` (pentru raport).
+- `construieste_grafice.py` – generează graficele finale (PNG + SVG) în `grafice/`, citind valorile din workbook: curba mortalității (2014 vs. 2024, ambele sexe) și curba de fertilitate feminină (15–49 ani, 2014 vs. 2024).
 
 ## Recalculare
 
 ```powershell
 python calcul/construieste_excel.py
 powershell -ExecutionPolicy Bypass -File calcul/recalculeaza_excel.ps1
+python calcul/construieste_grafice.py
 ```
 
 Sau, direct în Excel: deschide workbook-ul → `Formulas` → `Calculate Now` (`F9`) → salvează.
