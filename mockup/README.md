@@ -1,6 +1,6 @@
 # Mock-up – Vâlcea 65+ · panou de proximitate
 
-Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): paletă calmă alb–teal–albastru, carduri rotunjite cu umbre fine, ierarhie vizuală clară, indicatori KPI sus, hartă + listă + detaliu, previzualizare mobilă și nota de transparență privind datele.
+Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): paletă calmă alb–teal–albastru, carduri rotunjite cu umbre fine, ierarhie vizuală clară, indicatori KPI sus, hartă + listă + detaliu, previzualizare pe tablete dedicate și nota de transparență privind datele.
 
 ## Fișiere
 
@@ -11,7 +11,7 @@ Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): pal
 | `valcea65_mockup_preview.png` | captură completă a ecranului (pentru raport / slide-uri) |
 | `valcea65_mockup.pdf` | versiunea PDF a mock-up-ului (pentru anexe) |
 | `PROBLEMA_SOLUTIE.md` | formularea problemei și descrierea soluției |
-| `SOLUTIE.md` | soluția unică propusă (panou de prioritate + check-in zilnic) și cifrele pe comune (POP108D) |
+| `SOLUTIE.md` | soluția unică propusă (panou de prioritate + tabletă dedicată cu check-in zilnic) și cifrele pe comune (POP108D) |
 
 ## Ce arată mock-up-ul
 
@@ -19,7 +19,7 @@ Inspirat de estetica **medical UI design** (Pinterest: *medical UI design*): pal
 2. **Hartă de prioritate** – pinii celor 6 comune din top (Stănești, Glăvile, Boișoara, Runcu, Orlești, Scundu), cu filtre „65+ ≥ 39%” și „creștere ≥ 10 pp”.
 3. **Listă + fișă comună** – ponderea 65+ în 2014 vs. 2024, creșterea în puncte procentuale, direcții de intervenție (echipă mobilă, transport sanitar, centru de zi / telemedicină).
 4. **Comparație 2014 → 2024** – bare pentru fiecare comună din top.
-5. **Aplicația de teren** – două ecrane mobile: traseul echipei mobile și check-in-ul zilnic pentru vârstnicul singur (cu alertă către aparținător dacă nu se înregistrează check-in-ul).
+5. **Dispozitivele dedicate din teren** – două tablete pe care rulează strict aplicația Vâlcea 65+ (mod kiosk): **tableta vârstnicului** (touchscreen cu butonul „Sunt bine” + butoane fizice „Sunt bine”, „Ajutor”, „Asistență”) și **tableta echipei mobile** (traseul zilei + butoane fizice „Hartă”, „Check-in”, „Apel”). Fiecare vârstnic primește acasă tableta dedicată, cu alertă către aparținător dacă nu se înregistrează check-in-ul.
 
 ## Date și limitări
 
