@@ -1,0 +1,686 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vâlcea 65+ · Panou de proximitate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="valcea65_mockup.css" />
+</head>
+<body>
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+        </div>
+        <div class="brand-text">
+          <strong>Vâlcea 65+</strong>
+          <span>panou de proximitate</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-controls="sidebar" aria-expanded="true" aria-label="Restrânge meniul">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-label">Principal</div>
+      <nav class="nav">
+        <button class="nav-item active" type="button" onclick="activateNav(this)" title="Panou general">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span class="nav-text">Panou general</span>
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)" title="Hartă de risc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Z"/><path d="M9 4v13M15 6.5v13"/></svg>
+          <span class="nav-text">Hartă de risc</span>
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)" title="Comune &amp; indicatori">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3.5-4 3 2.5L19 8"/></svg>
+          <span class="nav-text">Comune &amp; indicatori</span>
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)" title="Proiecții">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c3-7 5-10 8-10s5 3 8 10"/><path d="M12 7v10M8.5 17h7"/></svg>
+          <span class="nav-text">Proiecții</span>
+        </button>
+        <button class="nav-item" type="button" onclick="activateNav(this)" title="Rapoarte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7V3Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          <span class="nav-text">Rapoarte</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="profile" title="Echipa DSP Vâlcea">
+      <div class="avatar">DSP</div>
+      <div class="profile-text">
+        <b>Echipa DSP Vâlcea</b>
+        <span>admin</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h1>Unde intervenim mai întâi?</h1>
+        <p class="subtitle">Îmbătrânirea populației și prioritatea serviciilor de proximitate pentru vârstnici</p>
+      </div>
+      <div class="top-actions">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="Caută o comună…" autocomplete="off" />
+        </label>
+        <button class="btn btn-primary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7V3Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          Generează raport
+        </button>
+      </div>
+    </header>
+
+    <!-- COMPARAȚIE ÎNTRE ANI -->
+    <section class="toolbar" aria-label="Comparație între ani">
+      <div class="toolbar-left">
+        <span class="toolbar-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M9 15h6"/></svg>
+          Compară datele
+        </span>
+        <div class="year-picker">
+          <label class="year-field">
+            <span class="year-field-label">De la</span>
+            <span class="select-wrap">
+              <select id="yearFrom" class="select" aria-label="An de referință">
+                <option value="2014" selected>2014</option>
+                <option value="2024">2024</option>
+              </select>
+              <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </label>
+          <svg class="year-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+          <label class="year-field">
+            <span class="year-field-label">Până la</span>
+            <span class="select-wrap">
+              <select id="yearTo" class="select" aria-label="An de comparație">
+                <option value="2014">2014</option>
+                <option value="2024" selected>2024</option>
+              </select>
+              <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI -->
+    <section class="kpi-row">
+      <div class="kpi teal">
+        <div class="kpi-top">
+          <span class="kpi-label">Populația de 65+ ani</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/></svg></div>
+        </div>
+        <div class="kpi-value" id="kpiShareVal">23,97<small>%</small></div>
+        <div class="kpi-delta up" id="kpiShareDelta">▲ +3,70 pp față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true">
+          <path class="spark-area" d="M2 22 C35 20, 50 19, 78 16 S130 13, 158 9 S196 6, 218 4 L218 28 L2 28Z" />
+          <path class="spark-line" d="M2 22 C35 20, 50 19, 78 16 S130 13, 158 9 S196 6, 218 4" />
+        </svg>
+      </div>
+      <div class="kpi blue">
+        <div class="kpi-top">
+          <span class="kpi-label">Vârsta mediană</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+        </div>
+        <div class="kpi-value" id="kpiAgeVal">48,11<small>ani</small></div>
+        <div class="kpi-delta up" id="kpiAgeDelta">▲ +4,08 ani față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true">
+          <path class="spark-area" d="M2 23 C38 21, 58 20, 88 16 S140 12, 168 8 S198 6, 218 5 L218 28 L2 28Z" />
+          <path class="spark-line" d="M2 23 C38 21, 58 20, 88 16 S140 12, 168 8 S198 6, 218 5" />
+        </svg>
+      </div>
+      <div class="kpi violet">
+        <div class="kpi-top">
+          <span class="kpi-label">Indice de îmbătrânire</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V9M12 19V5M19 19v-7"/><path d="M3 19h18"/></svg></div>
+        </div>
+        <div class="kpi-value" id="kpiAgingVal">183,83<small>la 100 tineri</small></div>
+        <div class="kpi-delta up" id="kpiAgingDelta">▲ +41,89 față de 2014</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true">
+          <path class="spark-area" d="M2 24 C40 22, 64 20, 95 17 S145 12, 172 9 S200 6, 218 4 L218 28 L2 28Z" />
+          <path class="spark-line" d="M2 24 C40 22, 64 20, 95 17 S145 12, 172 9 S200 6, 218 4" />
+        </svg>
+      </div>
+      <div class="kpi coral">
+        <div class="kpi-top">
+          <span class="kpi-label">Comune prioritare</span>
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.2"/></svg></div>
+        </div>
+        <div class="kpi-value">6<small>din 89 localități</small></div>
+        <div class="kpi-delta muted-delta" id="kpiTopDelta">Top după ponderea 65+ în 2024</div>
+        <svg class="spark" viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true">
+          <rect x="8" y="12" width="22" height="12" rx="3" fill="#dc2626" opacity=".2"/>
+          <rect x="42" y="9" width="22" height="15" rx="3" fill="#dc2626" opacity=".32"/>
+          <rect x="76" y="6" width="22" height="18" rx="3" fill="#dc2626" opacity=".75"/>
+          <rect x="110" y="10" width="22" height="14" rx="3" fill="#dc2626" opacity=".32"/>
+          <rect x="144" y="13" width="22" height="11" rx="3" fill="#dc2626" opacity=".2"/>
+          <rect x="178" y="15" width="22" height="9" rx="3" fill="#dc2626" opacity=".14"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- MAP + LIST -->
+    <section class="content-grid">
+      <article class="card map-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Hartă de prioritate</h2>
+            <p class="card-sub">Ponderea populației de 65+ ani pe localități · apasă un pin pentru detalii</p>
+          </div>
+          <div class="segmented" id="filterPills">
+            <button class="pill active" type="button" data-filter="all">Toate</button>
+            <button class="pill" type="button" data-filter="high">65+ ≥ 39%</button>
+            <button class="pill" type="button" data-filter="fast">Creștere ≥ 10 pp</button>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <svg class="map-svg" viewBox="0 0 620 410" role="img" aria-label="Hartă stilizată a județului Vâlcea cu localitățile prioritare">
+            <defs>
+              <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1" fill="#d4d4d8" opacity=".55"/>
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="620" height="410" fill="url(#dots)" opacity=".5"/>
+            <path d="M292 34 C360 26, 445 62, 478 122 C510 180, 495 238, 464 286 C430 338, 366 371, 294 367 C220 363, 150 334, 118 274 C88 218, 94 146, 138 96 C174 55, 236 39, 292 34 Z"
+                  fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+            <path d="M292 34 C360 26, 445 62, 478 122 C510 180, 495 238, 464 286 C430 338, 366 371, 294 367 C220 363, 150 334, 118 274 C88 218, 94 146, 138 96 C174 55, 236 39, 292 34 Z"
+                  fill="none" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="4 6" opacity=".9"/>
+            <!-- rețea stilizată -->
+            <path d="M235 64 C245 130, 282 175, 300 225 C320 280, 305 320, 286 350" fill="none" stroke="#e4e4e7" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M402 100 C375 160, 345 190, 300 225 C250 265, 215 292, 165 300" fill="none" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/>
+            <!-- contururi decorative -->
+            <path d="M170 120 C205 108, 238 115, 260 132 M350 250 C386 240, 418 208, 432 170 M195 268 C220 280, 250 286, 275 284" fill="none" stroke="#e4e4e7" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 8"/>
+            <text x="42" y="60" font-size="10.5" font-weight="600" fill="#a1a1aa" letter-spacing="1.2">JUDEȚUL VÂLCEA</text>
+            <!-- pinii se generează din JS -->
+            <g id="mapPins">
+
+            <g class="map-pin active" data-id="stanesti" transform="translate(335 92)" onclick="selectCommune('stanesti')">
+              <circle class="pin-halo" r="23" fill="#dc2626" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#dc2626" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">1</text>
+              <text class="pin-label" x="18" y="-12" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Stănești</text>
+            </g>
+            <g class="map-pin" data-id="glavile" transform="translate(245 104)" onclick="selectCommune('glavile')">
+              <circle class="pin-halo" r="23" fill="#dc2626" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#dc2626" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">2</text>
+              <text class="pin-label" x="18" y="-12" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Glăvile</text>
+            </g>
+            <g class="map-pin" data-id="boisoara" transform="translate(332 176)" onclick="selectCommune('boisoara')">
+              <circle class="pin-halo" r="23" fill="#d97706" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#d97706" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">3</text>
+              <text class="pin-label" x="18" y="4" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Boișoara</text>
+            </g>
+            <g class="map-pin" data-id="runcu" transform="translate(230 238)" onclick="selectCommune('runcu')">
+              <circle class="pin-halo" r="23" fill="#0d9488" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#0d9488" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">4</text>
+              <text class="pin-label" x="18" y="4" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Runcu</text>
+            </g>
+            <g class="map-pin" data-id="orlesti" transform="translate(172 178)" onclick="selectCommune('orlesti')">
+              <circle class="pin-halo" r="23" fill="#d97706" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#d97706" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">5</text>
+              <text class="pin-label" x="18" y="4" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Orlești</text>
+            </g>
+            <g class="map-pin" data-id="scundu" transform="translate(178 272)" onclick="selectCommune('scundu')">
+              <circle class="pin-halo" r="23" fill="#0d9488" opacity=".18"></circle>
+              <circle class="pin-core" r="15" fill="#0d9488" stroke="white" stroke-width="2.5"></circle>
+              <text class="pin-rank" text-anchor="middle" y="3.4" font-size="10" font-weight="600" fill="white">6</text>
+              <text class="pin-label" x="18" y="4" text-anchor="start" font-size="10.5" font-weight="600" fill="#18181b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Scundu</text>
+            </g>
+            </g>
+          </svg>
+        </div>
+        <div class="legend">
+          <div class="legend-items">
+            <span><i class="dot-red"></i>risc ridicat (65+ ≥ 39%)</span>
+            <span><i class="dot-amber"></i>creștere accelerată (≥ 10 pp)</span>
+            <span><i class="dot-teal"></i>celelalte comune din top</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card list-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Comune prioritare</h2>
+            <p class="card-sub" id="communeListSub">Top 6 după ponderea populației de 65+ ani în 2024</p>
+          </div>
+          <span class="badge badge-outline">89 localități</span>
+        </div>
+        <div class="commune-list" id="communeList">
+      <button class="commune-row active high" type="button" data-id="stanesti" onclick="selectCommune('stanesti')">
+        <span class="rank">1</span>
+        <span>
+          <span class="commune-name">Stănești</span>
+          <span class="commune-meta">vârf județean <span class="trend-up">+6,5 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:96.42857142857143%"></span></span>
+        </span>
+        <span class="commune-val"><strong>40,5%</strong><span>65+ în 2024</span></span>
+      </button>
+      <button class="commune-row high" type="button" data-id="glavile" onclick="selectCommune('glavile')">
+        <span class="rank">2</span>
+        <span>
+          <span class="commune-name">Glăvile</span>
+          <span class="commune-meta">rural <span class="trend-up">+6,3 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:95.23809523809523%"></span></span>
+        </span>
+        <span class="commune-val"><strong>40,0%</strong><span>65+ în 2024</span></span>
+      </button>
+      <button class="commune-row fast" type="button" data-id="boisoara" onclick="selectCommune('boisoara')">
+        <span class="rank">3</span>
+        <span>
+          <span class="commune-name">Boișoara</span>
+          <span class="commune-meta">creștere rapidă <span class="trend-up">+12,4 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:93.33333333333333%"></span></span>
+        </span>
+        <span class="commune-val"><strong>39,2%</strong><span>65+ în 2024</span></span>
+      </button>
+      <button class="commune-row" type="button" data-id="runcu" onclick="selectCommune('runcu')">
+        <span class="rank">4</span>
+        <span>
+          <span class="commune-name">Runcu</span>
+          <span class="commune-meta">rural <span class="trend-up">+5,5 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:89.04761904761904%"></span></span>
+        </span>
+        <span class="commune-val"><strong>37,4%</strong><span>65+ în 2024</span></span>
+      </button>
+      <button class="commune-row fast" type="button" data-id="orlesti" onclick="selectCommune('orlesti')">
+        <span class="rank">5</span>
+        <span>
+          <span class="commune-name">Orlești</span>
+          <span class="commune-meta">creștere rapidă <span class="trend-up">+10,0 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:86.90476190476191%"></span></span>
+        </span>
+        <span class="commune-val"><strong>36,5%</strong><span>65+ în 2024</span></span>
+      </button>
+      <button class="commune-row" type="button" data-id="scundu" onclick="selectCommune('scundu')">
+        <span class="rank">6</span>
+        <span>
+          <span class="commune-name">Scundu</span>
+          <span class="commune-meta">rural <span class="trend-up">+9,5 pp</span></span>
+          <span class="bar-track"><span class="bar-fill" style="width:86.19047619047619%"></span></span>
+        </span>
+        <span class="commune-val"><strong>36,2%</strong><span>65+ în 2024</span></span>
+      </button>
+        </div>
+        <div class="list-foot">Selecția este orientativă. Pentru prioritizare finală se adaugă accesul la servicii (medic de familie, farmacie, spital, transport sanitar).</div>
+      </article>
+    </section>
+
+    <!-- DETAIL + CHART -->
+    <section class="detail-grid">
+      <article class="card detail-card" id="detailCard">
+      <div class="detail-top">
+        <div class="detail-name">
+          <div class="detail-avatar">1</div>
+          <div>
+            <h2>Stănești</h2>
+            <p>Comună rurală · județul Vâlcea · vârf județean</p>
+          </div>
+        </div>
+        <span class="badge badge-teal">Prioritate 1</span>
+      </div>
+      <div class="detail-stats">
+        <div class="stat"><span>Populație 65+ · 2024</span><strong>40,5<small>%</small></strong></div>
+        <div class="stat"><span>Populație 65+ · 2014</span><strong>34,0<small>%</small></strong></div>
+        <div class="stat"><span>Variație 2014 → 2024</span><strong style="color:hsl(var(--chart-4))">+6,5<small> pp</small></strong></div>
+        <div class="stat"><span>Loc în top județean</span><strong>#1<small> din 89</small></strong></div>
+      </div>
+      <div class="insight">
+        <div class="insight-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-4 10.5V17h8v-3.5A6 6 0 0 0 12 3Z"></path><path d="M9.5 20h5"></path></svg></div>
+        <p><b>Comună cu una dintre cele mai mari ponderi ale populației de 65+ ani din județ.</b> Între 2014 și 2024, ponderea 65+ a crescut cu 6,5 pp (de la 34,0% la 40,5%). Ponderea ridicată a vârstnicilor susține intervenții de proximitate pentru monitorizare și sprijin la domiciliu.</p>
+      </div>
+      <p class="rec-title">Direcții de intervenție · ipoteze de lucru</p>
+      <div class="rec-grid">
+        <div class="rec-card">
+          <div class="rec-ico coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"></path><path d="M12 9v4M10 11h4"></path></svg></div>
+          <strong>Echipă mobilă la domiciliu</strong>
+          <span>Vizite periodice pentru vârstnicii singuri sau cu mobilitate redusă.</span>
+        </div>
+        <div class="rec-card">
+          <div class="rec-ico blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"></rect><path d="M7 17v2M17 17v2M7 9h10M7 13h4"></path></svg></div>
+          <strong>Transport sanitar programat</strong>
+          <span>Curse planificate către medicul de familie / spitalul din Râmnicu Vâlcea.</span>
+        </div>
+        <div class="rec-card">
+          <div class="rec-ico teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V8l8-4 8 4v11"></path><path d="M9 19v-5h6v5M12 9v3M10.5 10.5h3"></path></svg></div>
+          <strong>Centru de zi &amp; telemedicină</strong>
+          <span>Punct de sprijin local și consultații la distanță cu specialiști.</span>
+        </div>
+      </div>
+      <div class="detail-actions">
+        <button class="btn btn-primary" type="button">Adaugă la planul de intervenție</button>
+        <button class="btn btn-secondary" type="button">Simulează proiecție</button>
+        <button class="btn btn-ghost" type="button">Export fișă comună</button>
+      </div>
+      </article>
+      <article class="card compare-card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">Comparație între ani</h2>
+            <p class="card-sub" id="compareSub">Ponderea populației de 65+ ani în comunele din top · 2014 → 2024</p>
+          </div>
+          <span class="badge badge-outline">variație pp</span>
+        </div>
+        <div class="chart-legend">
+          <span><i class="lg-base"></i><span id="lgBase">2014</span></span>
+          <span><i class="lg-current"></i><span id="lgCurrent">2024</span></span>
+        </div>
+        <div class="compare-list" id="compareList">
+      <div class="cmp-row">
+        <span class="cmp-name">Stănești</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:80.95238095238095%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:96.42857142857143%"></span></span>
+        </span>
+        <span class="cmp-val">40,5%<small>+6,5 pp</small></span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-name">Glăvile</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:80.23809523809524%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:95.23809523809523%"></span></span>
+        </span>
+        <span class="cmp-val">40,0%<small>+6,3 pp</small></span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-name">Boișoara</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:63.80952380952382%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:93.33333333333333%"></span></span>
+        </span>
+        <span class="cmp-val">39,2%<small>+12,4 pp</small></span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-name">Runcu</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:75.95238095238095%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:89.04761904761904%"></span></span>
+        </span>
+        <span class="cmp-val">37,4%<small>+5,5 pp</small></span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-name">Orlești</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:63.095238095238095%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:86.90476190476191%"></span></span>
+        </span>
+        <span class="cmp-val">36,5%<small>+10,0 pp</small></span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-name">Scundu</span>
+        <span class="cmp-bars">
+          <span class="cmp-track"><span class="cmp-fill base" style="width:63.57142857142857%"></span></span>
+          <span class="cmp-track"><span class="cmp-fill current" style="width:86.19047619047619%"></span></span>
+        </span>
+        <span class="cmp-val">36,2%<small>+9,5 pp</small></span>
+      </div>
+        </div>
+        <div class="chart-foot" id="compareFoot">Creșterea cea mai accentuată: <b>Boișoara (+12,4 pp)</b>, urmată de Orlești (+10,0 pp) și Scundu (+9,5 pp).</div>
+      </article>
+    </section>
+
+    <!-- DEDICATED DEVICE -->
+    <section class="card device-section">
+      <div class="card-head device-section-head">
+        <div>
+          <h2 class="card-title">Dispozitivele dedicate din teren</h2>
+          <p class="card-sub">Fiecare vârstnic primește acasă o tabletă pe care rulează <b>strict aplicația Vâlcea 65+</b> - touchscreen mare și butoane fizice, fără alte aplicații</p>
+        </div>
+        <span class="badge badge-outline">kiosk · o singură aplicație</span>
+      </div>
+
+      <div class="devices-wrap">
+        <!-- Device 1: tableta vârstnicului -->
+        <div class="device-block">
+          <div class="device">
+            <div class="device-top">
+              <span class="device-brand">Vâlcea 65+</span>
+              <span class="device-cam"></span>
+              <span class="device-speaker"></span>
+            </div>
+            <div class="device-screen">
+              <div class="device-status"><span>08:42 · marți, 22 decembrie</span><span class="device-signal"><i></i><i></i><i></i><i></i></span></div>
+              <div class="device-head">
+                <div class="device-kicker">Tableta vârstnicului</div>
+                <h3>Bună, doamnă Maria</h3>
+                <p>Totul este în regulă astăzi?</p>
+              </div>
+              <div class="device-body senior-body">
+                <div class="checkin-card">
+                  <div class="checkin-ring">
+                    <svg class="checkin-ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+                      <circle class="ring-track" cx="100" cy="100" r="92" />
+                      <circle class="ring-progress" cx="100" cy="100" r="92" />
+                    </svg>
+                    <div class="checkin-inner">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-6.5-4-6.5-9.2A3.8 3.8 0 0 1 12 8.2a3.8 3.8 0 0 1 6.5 2.6C18.5 16 12 20 12 20Z"/><path d="m9 12.2 2 2 4-4.2"/></svg>
+                      <strong>Trimis</strong>
+                      <span>08:42 · confirmat</span>
+                    </div>
+                  </div>
+                  <p class="checkin-status">Check-in trimis la 08:42 · fiica și asistenta au fost anunțate.</p>
+                </div>
+                <div class="senior-side">
+                  <div class="mini-card">
+                    <div class="care-top">
+                      <span class="app-label">Următoarea vizită</span>
+                      <span class="care-pill">programată</span>
+                    </div>
+                    <div class="care-row">
+                      <div class="care-avatar">MC</div>
+                      <div><strong>Maria C., asistentă</strong><span>Joi, 10:00 · la domiciliu</span></div>
+                    </div>
+                  </div>
+                  <div class="mini-card note-card">
+                    <strong class="note-title"><span class="dot amber"></span>Dacă nu se înregistrează check-in-ul</strong>
+                    <p>Până la ora 12:00, fiica dumneavoastră primește o alertă. După 24 h, echipa mobilă verifică la domiciliu.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="device-buttons">
+              <span class="hw-btn hw-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Sunt bine</span>
+              <span class="hw-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>Ajutor</span>
+              <span class="hw-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Asistență</span>
+            </div>
+          </div>
+          <div class="device-caption">
+            <div class="device-caption-head">
+              <span class="device-num">1</span>
+              <strong>Tableta vârstnicului</strong>
+              <span class="badge badge-outline">la domiciliu</span>
+            </div>
+            <p>Dispozitivul personal al fiecărui vârstnic: pornește direct în aplicația Vâlcea 65+, fără meniu, browser sau alte aplicații. Butonul mare „Sunt bine” este disponibil și pe ecranul tactil, iar butoanele fizice de sub ecran („Sunt bine”, „Ajutor”, „Asistență”) rămân la îndemână.</p>
+          </div>
+        </div>
+
+        <!-- Device 2: tableta echipei mobile -->
+        <div class="device-block">
+          <div class="device">
+            <div class="device-top">
+              <span class="device-brand">Vâlcea 65+</span>
+              <span class="device-cam"></span>
+              <span class="device-speaker"></span>
+            </div>
+            <div class="device-screen">
+              <div class="device-status"><span>09:41 · marți, 22 decembrie</span><span class="device-signal"><i></i><i></i><i></i><i></i></span></div>
+              <div class="device-head">
+                <div class="device-kicker">Tableta echipei mobile</div>
+                <h3>Vizitele de azi</h3>
+                <p>3 opriri pe traseu · 2 check-in-uri primite</p>
+              </div>
+              <div class="device-body team-body">
+                <div class="mini-card route-card">
+                  <div class="route-stop">
+                    <span class="stop-num">1</span>
+                    <div><strong>Stănești</strong><span>Pondere 65+ peste 40% · vârf județean</span></div>
+                    <time class="route-time">09:30</time>
+                  </div>
+                  <div class="route-stop">
+                    <span class="stop-num amber">2</span>
+                    <div><strong>Boișoara</strong><span>Îmbătrânire accelerată · prioritate mobilă</span></div>
+                    <time class="route-time">11:15</time>
+                  </div>
+                  <div class="route-stop">
+                    <span class="stop-num">3</span>
+                    <div><strong>Glăvile</strong><span>Pondere 65+ peste 39% · prioritate ridicată</span></div>
+                    <time class="route-time">13:00</time>
+                  </div>
+                </div>
+                <div class="team-side">
+                  <div class="mini-card">
+                    <div class="care-row">
+                      <div class="care-avatar">AM</div>
+                      <div><strong>Ana M., asistentă comunitară</strong><span>4 vizite programate · 2 check-in-uri primite</span></div>
+                    </div>
+                  </div>
+                  <div class="mini-card">
+                    <span class="app-label">Următoarea oprire</span>
+                    <strong class="next-stop">Stănești · 09:30</strong>
+                    <p class="mini-copy">Traseul pornește din centrul comunei; aplicația afișează doar vizitele de azi.</p>
+                  </div>
+                  <button class="app-btn" type="button">Începe traseul <span aria-hidden="true">→</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="device-buttons">
+              <span class="hw-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.2"/></svg>Hartă</span>
+              <span class="hw-btn hw-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Check-in</span>
+              <span class="hw-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Apel</span>
+            </div>
+          </div>
+          <div class="device-caption">
+            <div class="device-caption-head">
+              <span class="device-num">2</span>
+              <strong>Tableta echipei mobile</strong>
+              <span class="badge badge-outline">în teren</span>
+            </div>
+            <p>Aceeași aplicație, pe un dispozitiv dedicat echipei: traseul zilei cu comunele prioritare, check-in-urile primite și butoane fizice pentru hartă, check-in și apel. Ambele tablete rulează exclusiv aplicația Vâlcea 65+.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="device-strip">
+        <div class="device-fact">
+          <div class="device-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg></div>
+          <div><strong>Blocat pe o singură aplicație</strong><span>Mod kiosk: pornește direct în Vâlcea 65+, fără browser, magazin de aplicații sau setări.</span></div>
+        </div>
+        <div class="device-fact">
+          <div class="device-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M9 18.5h6"/><path d="M12 6v5M9.5 8.5h5"/></svg></div>
+          <div><strong>Touchscreen + butoane fizice</strong><span>Tabletă cu ecran tactil mare și butoane fizice mari, ușor de găsit pipăind, chiar și fără ochelari.</span></div>
+        </div>
+        <div class="device-fact">
+          <div class="device-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8Z"/><path d="M9.5 20v-5h5v5"/></svg></div>
+          <div><strong>Instalat la domiciliu</strong><span>Asistenta comunitară configurează numele, ora limită și persoana de contact; dispozitivul rămâne la vârstnic.</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script type="application/json" id="valceaData">
+{
+  "county": {
+    "share65": {
+      "2014": 20.27,
+      "2024": 23.97
+    },
+    "medianAge": {
+      "2014": 44.03,
+      "2024": 48.11
+    },
+    "agingIndex": {
+      "2014": 141.94,
+      "2024": 183.83
+    }
+  },
+  "communes": [
+    {
+      "id": "stanesti",
+      "name": "Stănești",
+      "values": {
+        "2014": 34,
+        "2024": 40.5
+      },
+      "x": 335,
+      "y": 92,
+      "note": "Comună cu una dintre cele mai mari ponderi ale populației de 65+ ani din județ."
+    },
+    {
+      "id": "glavile",
+      "name": "Glăvile",
+      "values": {
+        "2014": 33.7,
+        "2024": 40
+      },
+      "x": 245,
+      "y": 104,
+      "note": "Pondere foarte ridicată a vârstnicilor, într-o comună rurală cu populație în scădere."
+    },
+    {
+      "id": "boisoara",
+      "name": "Boișoara",
+      "values": {
+        "2014": 26.8,
+        "2024": 39.2
+      },
+      "x": 332,
+      "y": 176,
+      "note": "Comună cu îmbătrânire accelerată: ponderea 65+ a crescut puternic în intervalul analizat."
+    },
+    {
+      "id": "runcu",
+      "name": "Runcu",
+      "values": {
+        "2014": 31.9,
+        "2024": 37.4
+      },
+      "x": 230,
+      "y": 238,
+      "note": "Pondere ridicată a vârstnicilor și tendință de creștere susținută a îmbătrânirii."
+    },
+    {
+      "id": "orlesti",
+      "name": "Orlești",
+      "values": {
+        "2014": 26.5,
+        "2024": 36.5
+      },
+      "x": 172,
+      "y": 178,
+      "note": "Creștere rapidă a ponderii vârstnicilor, tipică pentru mediul rural din Oltenia."
+    },
+    {
+      "id": "scundu",
+      "name": "Scundu",
+      "values": {
+        "2014": 26.7,
+        "2024": 36.2
+      },
+      "x": 178,
+      "y": 272,
+      "note": "Îmbătrânire accentuată a populației, tipică pentru mediul rural din Oltenia."
+    }
+  ]
+}
+</script>
+<script src="valcea65_mockup.js"></script>
+</body>
+</html>

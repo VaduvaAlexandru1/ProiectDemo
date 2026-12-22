@@ -1,0 +1,72 @@
+SEX,AGE,REF_AREA,TIME_PERIOD,UNIT_MEASURE,OBS_VALUE
+Feminin,0-  4 ani,Valcea,2014,Numar persoane,20.0
+Feminin,0-  4 ani,Valcea,2024,Numar persoane,6.0
+Feminin,10-14 ani,Valcea,2014,Numar persoane,1.0
+Feminin,10-14 ani,Valcea,2024,Numar persoane,2.0
+Feminin,15-19 ani,Valcea,2014,Numar persoane,6.0
+Feminin,15-19 ani,Valcea,2024,Numar persoane,2.0
+Feminin,20-24 ani,Valcea,2014,Numar persoane,6.0
+Feminin,20-24 ani,Valcea,2024,Numar persoane,1.0
+Feminin,25-29 ani,Valcea,2014,Numar persoane,3.0
+Feminin,30-34 ani,Valcea,2014,Numar persoane,5.0
+Feminin,30-34 ani,Valcea,2024,Numar persoane,6.0
+Feminin,35-39 ani,Valcea,2014,Numar persoane,9.0
+Feminin,35-39 ani,Valcea,2024,Numar persoane,6.0
+Feminin,40-44 ani,Valcea,2014,Numar persoane,14.0
+Feminin,40-44 ani,Valcea,2024,Numar persoane,8.0
+Feminin,45-49 ani,Valcea,2014,Numar persoane,24.0
+Feminin,45-49 ani,Valcea,2024,Numar persoane,22.0
+Feminin,5-  9 ani,Valcea,2014,Numar persoane,1.0
+Feminin,5-  9 ani,Valcea,2024,Numar persoane,2.0
+Feminin,50-54 ani,Valcea,2014,Numar persoane,46.0
+Feminin,50-54 ani,Valcea,2024,Numar persoane,36.0
+Feminin,55- 59 ani,Valcea,2014,Numar persoane,68.0
+Feminin,55- 59 ani,Valcea,2024,Numar persoane,37.0
+Feminin,60-64 ani,Valcea,2014,Numar persoane,109.0
+Feminin,60-64 ani,Valcea,2024,Numar persoane,66.0
+Feminin,65-69 ani,Valcea,2014,Numar persoane,107.0
+Feminin,65-69 ani,Valcea,2024,Numar persoane,110.0
+Feminin,70-74 ani,Valcea,2014,Numar persoane,166.0
+Feminin,70-74 ani,Valcea,2024,Numar persoane,160.0
+Feminin,75-79 ani,Valcea,2014,Numar persoane,374.0
+Feminin,75-79 ani,Valcea,2024,Numar persoane,211.0
+Feminin,80-84 ani,Valcea,2014,Numar persoane,435.0
+Feminin,80-84 ani,Valcea,2024,Numar persoane,272.0
+Feminin,85 ani si peste,Valcea,2014,Numar persoane,649.0
+Feminin,85 ani si peste,Valcea,2024,Numar persoane,598.0
+Masculin,0-  4 ani,Valcea,2014,Numar persoane,12.0
+Masculin,0-  4 ani,Valcea,2024,Numar persoane,10.0
+Masculin,10-14 ani,Valcea,2014,Numar persoane,5.0
+Masculin,10-14 ani,Valcea,2024,Numar persoane,1.0
+Masculin,15-19 ani,Valcea,2014,Numar persoane,5.0
+Masculin,15-19 ani,Valcea,2024,Numar persoane,6.0
+Masculin,20-24 ani,Valcea,2014,Numar persoane,9.0
+Masculin,20-24 ani,Valcea,2024,Numar persoane,6.0
+Masculin,25-29 ani,Valcea,2014,Numar persoane,8.0
+Masculin,25-29 ani,Valcea,2024,Numar persoane,6.0
+Masculin,30-34 ani,Valcea,2014,Numar persoane,12.0
+Masculin,30-34 ani,Valcea,2024,Numar persoane,8.0
+Masculin,35-39 ani,Valcea,2014,Numar persoane,20.0
+Masculin,35-39 ani,Valcea,2024,Numar persoane,18.0
+Masculin,40-44 ani,Valcea,2014,Numar persoane,37.0
+Masculin,40-44 ani,Valcea,2024,Numar persoane,28.0
+Masculin,45-49 ani,Valcea,2014,Numar persoane,64.0
+Masculin,45-49 ani,Valcea,2024,Numar persoane,45.0
+Masculin,5-  9 ani,Valcea,2014,Numar persoane,2.0
+Masculin,5-  9 ani,Valcea,2024,Numar persoane,1.0
+Masculin,50-54 ani,Valcea,2014,Numar persoane,103.0
+Masculin,50-54 ani,Valcea,2024,Numar persoane,91.0
+Masculin,55- 59 ani,Valcea,2014,Numar persoane,167.0
+Masculin,55- 59 ani,Valcea,2024,Numar persoane,124.0
+Masculin,60-64 ani,Valcea,2014,Numar persoane,184.0
+Masculin,60-64 ani,Valcea,2024,Numar persoane,145.0
+Masculin,65-69 ani,Valcea,2014,Numar persoane,211.0
+Masculin,65-69 ani,Valcea,2024,Numar persoane,220.0
+Masculin,70-74 ani,Valcea,2014,Numar persoane,228.0
+Masculin,70-74 ani,Valcea,2024,Numar persoane,246.0
+Masculin,75-79 ani,Valcea,2014,Numar persoane,360.0
+Masculin,75-79 ani,Valcea,2024,Numar persoane,223.0
+Masculin,80-84 ani,Valcea,2014,Numar persoane,315.0
+Masculin,80-84 ani,Valcea,2024,Numar persoane,213.0
+Masculin,85 ani si peste,Valcea,2014,Numar persoane,316.0
+Masculin,85 ani si peste,Valcea,2024,Numar persoane,344.0

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vâlcea 65+ · Tableta care ține legătura</title>
+<meta name="description" content="Tableta Vâlcea 65+: un buton mare de check-in pentru vârstnicii din Vâlcea, alertă automată către familie și traseul zilei pentru echipa mobilă." />
+<meta name="theme-color" content="#04211f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ANUNȚ -->
+<div class="announce" role="region" aria-label="Anunț">
+  <p>
+    <span class="announce-tag">Nou</span>
+    <span>Tabletele Vâlcea 65+ intră în pilot în 6 comune.</span>
+    <a href="#features">Vezi ce conține pachetul <span aria-hidden="true">→</span></a>
+  </p>
+</div>
+
+<!-- HEADER -->
+<div class="header-shell">
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Vâlcea 65+ · acasă">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-6.5-4-6.5-9.2A3.8 3.8 0 0 1 12 8.2a3.8 3.8 0 0 1 6.5 2.6C18.5 16 12 20 12 20Z"/><path d="M12 10.5v4M10 12.5h4"/></svg>
+      </span>
+      <span class="brand-name">Vâlcea 65+</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigare principală">
+      <a href="#features">Funcții</a>
+      <a href="#povesti">Povești</a>
+      <a href="#intrebari">Ajutor</a>
+      <a href="#descarcare">Descărcare</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="login-link" href="#descarcare">Intră în cont</a>
+      <a class="btn btn-primary btn-sm" href="#descarcare">Obține tableta</a>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-copy">
+      <h1>Sunt bine.<br />Dintr-o atingere.</h1>
+      <p class="hero-sub">O tabletă dedicată fiecărui vârstnic din Vâlcea: un buton mare de check-in, alertă automată către familie și traseul zilei pentru echipa mobilă.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#descarcare">Obține tableta</a>
+        <a class="btn btn-secondary" href="#features">Vezi cum funcționează <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hero-trust"><span class="trust-dot" aria-hidden="true"></span> Pilot cu DSP Vâlcea în cele 6 comune prioritare · date INS/TEMPO</p>
+    </div>
+
+    <!-- DEMO INTERACTIV -->
+    <div class="container hero-stage">
+      <div class="stage">
+        <div class="stage-bar">
+          <div class="stage-tabs" role="tablist" aria-label="Alege tableta">
+            <button class="stage-tab active" type="button" role="tab" id="tab-senior" aria-selected="true" aria-controls="view-senior" data-view="senior">Tableta vârstnicului</button>
+            <button class="stage-tab" type="button" role="tab" id="tab-team" aria-selected="false" aria-controls="view-team" data-view="team">Tableta echipei mobile</button>
+          </div>
+          <span class="stage-note"><span class="live-dot" aria-hidden="true"></span><span id="stageNote">Demo interactiv · apasă „Sunt bine”</span></span>
+        </div>
+
+        <div class="tablet" role="group" aria-label="Previzualizare tabletă Vâlcea 65+">
+          <div class="tablet-top" aria-hidden="true"><span class="tablet-cam"></span></div>
+
+          <div class="tablet-screen">
+            <div class="tablet-status" aria-hidden="true">
+              <span>08:42 · marți, 22 decembrie</span>
+              <span class="status-icons"><i></i><i></i><i></i><i></i></span>
+            </div>
+
+            <!-- ecran vârstnic -->
+            <section class="app-view active" id="view-senior" role="tabpanel" aria-labelledby="tab-senior">
+              <div class="app-head">
+                <span class="app-kicker">Tableta vârstnicului</span>
+                <h2>Bună, doamnă Maria</h2>
+                <p>Totul este în regulă astăzi?</p>
+              </div>
+
+              <div class="senior-grid">
+                <div class="checkin-panel" id="checkinPanel">
+                  <button class="checkin-btn" id="checkinBtn" type="button" aria-describedby="checkinStatus">
+                    <svg class="checkin-ring" viewBox="0 0 200 200" aria-hidden="true">
+                      <circle class="ring-track" cx="100" cy="100" r="92" />
+                      <circle class="ring-progress" cx="100" cy="100" r="92" />
+                    </svg>
+                    <span class="checkin-inner">
+                      <svg class="checkin-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-6.5-4-6.5-9.2A3.8 3.8 0 0 1 12 8.2a3.8 3.8 0 0 1 6.5 2.6C18.5 16 12 20 12 20Z"/><path d="m9 12.2 2 2 4-4.2"/></svg>
+                      <strong id="checkinTitle">Sunt bine</strong>
+                      <span id="checkinText">atinge ecranul</span>
+                    </span>
+                  </button>
+                  <p class="checkin-status" id="checkinStatus" role="status" aria-live="polite">Check-in-ul de azi nu a fost trimis încă.</p>
+                </div>
+
+                <div class="senior-side">
+                  <div class="app-card">
+                    <div class="app-card-top">
+                      <span class="app-label">Următoarea vizită</span>
+                      <span class="pill">programată</span>
+                    </div>
+                    <div class="care-row">
+                      <span class="avatar" aria-hidden="true">MC</span>
+                      <div>
+                        <strong>Maria C., asistentă</strong>
+                        <span>Joi, 10:00 · la domiciliu</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="app-card note-card">
+                    <strong class="note-title"><span class="dot amber" aria-hidden="true"></span>Dacă nu se înregistrează check-in-ul</strong>
+                    <p>Până la ora 12:00, fiica dumneavoastră primește o alertă. După 24 h, echipa mobilă verifică la domiciliu.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- ecran echipa mobilă -->
+            <section class="app-view" id="view-team" role="tabpanel" aria-labelledby="tab-team" hidden>
+              <div class="app-head">
+                <span class="app-kicker">Tableta echipei mobile</span>
+                <h2>Vizitele de azi</h2>
+                <p>3 opriri pe traseu · 2 check-in-uri primite</p>
+              </div>
+
+              <div class="team-grid">
+                <div class="app-card route-card">
+                  <div class="route-stop">
+                    <span class="stop-num" aria-hidden="true">1</span>
+                    <div><strong>Stănești</strong><span>Pondere 65+ peste 40% · vârf județean</span></div>
+                    <time>09:30</time>
+                  </div>
+                  <div class="route-stop">
+                    <span class="stop-num amber" aria-hidden="true">2</span>
+                    <div><strong>Boișoara</strong><span>Îmbătrânire accelerată · prioritate mobilă</span></div>
+                    <time>11:15</time>
+                  </div>
+                  <div class="route-stop">
+                    <span class="stop-num" aria-hidden="true">3</span>
+                    <div><strong>Glăvile</strong><span>Pondere 65+ peste 39% · prioritate ridicată</span></div>
+                    <time>13:00</time>
+                  </div>
+                </div>
+
+                <div class="team-side">
+                  <div class="app-card">
+                    <div class="care-row">
+                      <span class="avatar" aria-hidden="true">AM</span>
+                      <div>
+                        <strong>Ana M., asistentă comunitară</strong>
+                        <span>4 vizite programate · 2 check-in-uri primite</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="app-card">
+                    <span class="app-label">Următoarea oprire</span>
+                    <strong class="next-stop">Stănești · 09:30</strong>
+                    <p class="card-copy">Traseul pornește din centrul comunei; aplicația afișează doar vizitele de azi.</p>
+                  </div>
+                  <button class="app-cta" type="button">Începe traseul <span aria-hidden="true">→</span></button>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- butoane fizice -->
+          <div class="tablet-buttons" data-for="senior">
+            <button class="hw-btn ok" id="hwOk" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              Sunt bine
+            </button>
+            <button class="hw-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>
+              Ajutor
+            </button>
+            <button class="hw-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              Asistență
+            </button>
+          </div>
+          <div class="tablet-buttons" data-for="team" hidden>
+            <button class="hw-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z"/><circle cx="12" cy="10.5" r="2.2"/></svg>
+              Hartă
+            </button>
+            <button class="hw-btn ok" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              Check-in
+            </button>
+            <button class="hw-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              Apel
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÎNCREDERE + CIFRE -->
+    <div class="container hero-proof">
+      <p class="proof-caption">Construită împreună cu asistenții comunitari din Vâlcea. Cifrele de mai jos sunt ilustrative pentru pilot.</p>
+      <div class="metrics" role="list">
+        <div class="metric" role="listitem"><strong>4,8<small>/5</small></strong><span>evaluarea asistenților din pilot</span></div>
+        <div class="metric" role="listitem"><strong>120+</strong><span>check-in-uri pe zi în pilot</span></div>
+        <div class="metric" role="listitem"><strong>3</strong><span>butoane fizice mari, ușor de găsit</span></div>
+        <div class="metric" role="listitem"><strong>0</strong><span>alte aplicații pe tabletă</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
